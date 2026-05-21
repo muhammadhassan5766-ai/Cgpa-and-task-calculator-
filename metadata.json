@@ -1,0 +1,6 @@
+{
+  "name": "Bahria GPA & Task Tracker",
+  "description": "A comprehensive CGPA calculator and assignment tracker customized for the Bahria University grading system, featuring offline Room SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
